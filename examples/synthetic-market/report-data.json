@@ -1,0 +1,489 @@
+{
+  "schema_version": "1.0",
+  "meta": {
+    "platform": "Atlas Market — synthetic demo",
+    "platform_url": "https://example.com/atlas-market",
+    "title": "Atlas Market: where should a field-service entrant start?",
+    "as_of": "2026-07-18T12:00:00-04:00",
+    "generated_at": "2026-07-18T12:30:00-04:00",
+    "geography": "North America · signed-out web marketplace · synthetic data",
+    "decision": "Decide whether a five-person B2B team should enter and which workflow to validate first.",
+    "locale": "en-US",
+    "ranking_rule": "Synthetic default popularity order, signed out, desktop web; rank is not revenue.",
+    "methodology": "Synthetic evidence demonstrates the schema and workflow. No value in this example describes a real company or market."
+  },
+  "verdict": {
+    "label": "Live but selective",
+    "score": 73,
+    "confidence": 0.68,
+    "summary": "The fictional marketplace has credible reach, active supply, and useful internal distribution, while segment monetization and long-tail retention remain unproven.",
+    "best_move": "Validate a narrow field proof and exception workflow with five design partners before building a broad operations suite.",
+    "main_risk": "Platform-wide activity does not prove payer conversion or retention for the proposed segment.",
+    "sensitivity": [
+      {"name": "Downside", "score": 61},
+      {"name": "Base", "score": 73},
+      {"name": "Upside", "score": 82}
+    ]
+  },
+  "kpis": [
+    {
+      "label": "Monthly buyers",
+      "value": "420K",
+      "period": "Synthetic Q2 2026",
+      "context": "Marketplace reach, not buyer activity in the target workflow segment.",
+      "claim_type": "synthetic platform claim",
+      "source_url": "https://example.com/atlas-market/audience"
+    },
+    {
+      "label": "Listed apps",
+      "value": "18K",
+      "period": "Synthetic July 2026",
+      "context": "Supply depth; active maintenance and seller concentration are not disclosed.",
+      "claim_type": "synthetic catalog fact",
+      "source_url": "https://example.com/atlas-market/catalog"
+    },
+    {
+      "label": "Buyer growth",
+      "value": "+14% YoY",
+      "period": "Synthetic Q2 2026",
+      "context": "Directionally positive platform momentum, not segment growth.",
+      "claim_type": "synthetic platform claim",
+      "source_url": "https://example.com/atlas-market/results"
+    },
+    {
+      "label": "Marketplace fee",
+      "value": "12%",
+      "period": "Synthetic current rule",
+      "context": "Illustrative transaction fee before support, infrastructure, tax, and acquisition costs.",
+      "claim_type": "synthetic rule",
+      "source_url": "https://example.com/atlas-market/fees"
+    }
+  ],
+  "viability": [
+    {
+      "label": "Audience scale and reach",
+      "score": 4.2,
+      "weight": 0.2,
+      "confidence": 0.78,
+      "evidence": "Synthetic monthly-buyer measure is large but platform-wide.",
+      "source_url": "https://example.com/atlas-market/audience"
+    },
+    {
+      "label": "Active demand and usage",
+      "score": 3.6,
+      "weight": 0.15,
+      "confidence": 0.65,
+      "evidence": "Synthetic transaction mix and rating depth suggest activity; retention is absent."
+    },
+    {
+      "label": "Monetization",
+      "score": 2.9,
+      "weight": 0.2,
+      "confidence": 0.5,
+      "evidence": "Fee and price cards are visible, but payer conversion and ARPPU are unknown."
+    },
+    {
+      "label": "Catalog and producer ecosystem",
+      "score": 4.0,
+      "weight": 0.15,
+      "confidence": 0.76,
+      "evidence": "The synthetic catalog has meaningful breadth and recent updates.",
+      "source_url": "https://example.com/atlas-market/catalog"
+    },
+    {
+      "label": "Distribution and support",
+      "score": 3.8,
+      "weight": 0.15,
+      "confidence": 0.7,
+      "evidence": "Search, collections, partner listings, and billing are available."
+    },
+    {
+      "label": "Operating resilience",
+      "score": 3.4,
+      "weight": 0.15,
+      "confidence": 0.58,
+      "evidence": "Synthetic growth is positive, while policy and concentration history are incomplete."
+    }
+  ],
+  "demand_mix": [
+    {
+      "label": "Operations",
+      "value": 42,
+      "unit": "%",
+      "scope": "Share of synthetic monthly marketplace transactions",
+      "source_url": "https://example.com/atlas-market/demand"
+    },
+    {
+      "label": "Analytics",
+      "value": 34,
+      "unit": "%",
+      "scope": "Share of synthetic monthly marketplace transactions",
+      "source_url": "https://example.com/atlas-market/demand"
+    },
+    {
+      "label": "Customer support",
+      "value": 24,
+      "unit": "%",
+      "scope": "Share of synthetic monthly marketplace transactions",
+      "source_url": "https://example.com/atlas-market/demand"
+    }
+  ],
+  "categories": [
+    {
+      "surface": "B2B apps",
+      "name": "Operations",
+      "url": "https://example.com/atlas-market/operations",
+      "ranking_rule": "Synthetic popularity order, signed out, desktop web",
+      "captured_at": "2026-07-18T12:00:00-04:00",
+      "leaders": [
+        {
+          "rank": 1,
+          "name": "RouteForge",
+          "url": "https://example.com/atlas-market/apps/routeforge",
+          "publisher": "Northline Labs",
+          "rating": 4.7,
+          "rating_count": 1840,
+          "monthly_downloads": 9200,
+          "downloads": "100K+",
+          "price": "$39/month",
+          "monetization": ["subscription"],
+          "updated_at": "2026-07-02",
+          "note": "Synthetic product and metrics.",
+          "source_url": "https://example.com/atlas-market/apps/routeforge"
+        },
+        {
+          "rank": 2,
+          "name": "ProofFlow",
+          "url": "https://example.com/atlas-market/apps/proofflow",
+          "publisher": "Cedar Systems",
+          "rating": 4.5,
+          "rating_count": 920,
+          "monthly_downloads": 6100,
+          "downloads": "50K+",
+          "price": "$24/month",
+          "monetization": ["subscription", "usage tier"],
+          "updated_at": "2026-06-28",
+          "note": "Synthetic product and metrics.",
+          "source_url": "https://example.com/atlas-market/apps/proofflow"
+        },
+        {
+          "rank": 3,
+          "name": "ShiftRelay",
+          "url": "https://example.com/atlas-market/apps/shiftrelay",
+          "publisher": "Relay Works",
+          "rating": 4.2,
+          "rating_count": 610,
+          "monthly_downloads": 4400,
+          "downloads": "25K+",
+          "price": "Free + IAP",
+          "monetization": ["freemium", "IAP"],
+          "updated_at": "2026-06-19",
+          "note": "Synthetic product and metrics.",
+          "source_url": "https://example.com/atlas-market/apps/shiftrelay"
+        }
+      ]
+    },
+    {
+      "surface": "B2B apps",
+      "name": "Analytics",
+      "url": "https://example.com/atlas-market/analytics",
+      "ranking_rule": "Synthetic popularity order, signed out, desktop web",
+      "captured_at": "2026-07-18T12:00:00-04:00",
+      "leaders": [
+        {
+          "rank": 1,
+          "name": "MetricNorth",
+          "url": "https://example.com/atlas-market/apps/metricnorth",
+          "publisher": "North Metric Inc.",
+          "rating": 4.8,
+          "rating_count": 2740,
+          "monthly_downloads": 11300,
+          "downloads": "250K+",
+          "price": "$59/month",
+          "monetization": ["subscription"],
+          "updated_at": "2026-07-10",
+          "note": "Synthetic product and metrics.",
+          "source_url": "https://example.com/atlas-market/apps/metricnorth"
+        },
+        {
+          "rank": 2,
+          "name": "CohortGlass",
+          "url": "https://example.com/atlas-market/apps/cohortglass",
+          "publisher": "Cohort Glass Ltd.",
+          "rating": 4.4,
+          "rating_count": 1380,
+          "monthly_downloads": 7200,
+          "downloads": "100K+",
+          "price": "$49/month",
+          "monetization": ["subscription"],
+          "updated_at": "2026-06-30",
+          "note": "Synthetic product and metrics.",
+          "source_url": "https://example.com/atlas-market/apps/cohortglass"
+        },
+        {
+          "rank": 3,
+          "name": "BoardSignal",
+          "url": "https://example.com/atlas-market/apps/boardsignal",
+          "publisher": "Signal House",
+          "rating": 4.1,
+          "rating_count": 530,
+          "monthly_downloads": 3900,
+          "downloads": "25K+",
+          "price": "$29/month",
+          "monetization": ["subscription"],
+          "updated_at": "2026-06-12",
+          "note": "Synthetic product and metrics.",
+          "source_url": "https://example.com/atlas-market/apps/boardsignal"
+        }
+      ]
+    },
+    {
+      "surface": "B2B apps",
+      "name": "Customer support",
+      "url": "https://example.com/atlas-market/support",
+      "ranking_rule": "Synthetic popularity order, signed out, desktop web",
+      "captured_at": "2026-07-18T12:00:00-04:00",
+      "leaders": [
+        {
+          "rank": 1,
+          "name": "HandoffHQ",
+          "url": "https://example.com/atlas-market/apps/handoffhq",
+          "publisher": "Harbor Support",
+          "rating": 4.6,
+          "rating_count": 1650,
+          "monthly_downloads": 8100,
+          "downloads": "100K+",
+          "price": "$35/month",
+          "monetization": ["subscription"],
+          "updated_at": "2026-07-07",
+          "note": "Synthetic product and metrics.",
+          "source_url": "https://example.com/atlas-market/apps/handoffhq"
+        },
+        {
+          "rank": 2,
+          "name": "QueuePilot",
+          "url": "https://example.com/atlas-market/apps/queuepilot",
+          "publisher": "Pilot Desk",
+          "rating": 4.3,
+          "rating_count": 780,
+          "monthly_downloads": 5200,
+          "downloads": "50K+",
+          "price": "$19/month",
+          "monetization": ["subscription"],
+          "updated_at": "2026-06-25",
+          "note": "Synthetic product and metrics.",
+          "source_url": "https://example.com/atlas-market/apps/queuepilot"
+        },
+        {
+          "rank": 3,
+          "name": "CaseThread",
+          "url": "https://example.com/atlas-market/apps/casethread",
+          "publisher": "Thread Tools",
+          "rating": 4.0,
+          "rating_count": 410,
+          "monthly_downloads": 3100,
+          "downloads": "10K+",
+          "price": "Free + paid tier",
+          "monetization": ["freemium"],
+          "updated_at": "2026-06-08",
+          "note": "Synthetic product and metrics.",
+          "source_url": "https://example.com/atlas-market/apps/casethread"
+        }
+      ]
+    }
+  ],
+  "economics": [
+    {
+      "label": "Marketplace fee",
+      "value": "12% of synthetic marketplace receipts",
+      "implication": "Model 88% gross receipts before tax, support, infrastructure, and acquisition.",
+      "source_url": "https://example.com/atlas-market/fees"
+    },
+    {
+      "label": "Observed price center",
+      "value": "$19–$59 per month in the synthetic leader set",
+      "implication": "Test a narrow paid workflow before a broad free suite.",
+      "source_url": "https://example.com/atlas-market/catalog"
+    },
+    {
+      "label": "Partner distribution",
+      "value": "Synthetic featured collections and solution partners",
+      "implication": "Recruit design partners before relying on general search.",
+      "source_url": "https://example.com/atlas-market/partners"
+    },
+    {
+      "label": "Acquisition economics",
+      "value": "Not public in the synthetic scenario",
+      "implication": "Cap paid spend until 90-day contribution margin is observed."
+    }
+  ],
+  "opportunities": [
+    {
+      "rank": 1,
+      "name": "Field proof and exception workflow",
+      "raw_score": 71.1,
+      "adjusted_score": 63.8,
+      "confidence": 0.66,
+      "status": "product hypothesis",
+      "why": "Synthetic operations demand and repeated workflow friction create a narrow job with partner distribution.",
+      "invalidator": "Fewer than three of five design partners run the workflow weekly or fewer than two accept the target price.",
+      "next_test": "Interview 20 operators, recruit five partners, and test one proof-to-resolution loop.",
+      "source_url": "https://example.com/atlas-market/operations"
+    },
+    {
+      "rank": 2,
+      "name": "Support handoff assistant",
+      "raw_score": 67.3,
+      "adjusted_score": 59.4,
+      "confidence": 0.61,
+      "status": "product hypothesis",
+      "why": "A recurring handoff job has visible quality gaps and manageable technical scope.",
+      "invalidator": "Resolution time does not improve by at least 15% in the pilot.",
+      "next_test": "Prototype one cross-team handoff and measure time-to-ownership.",
+      "source_url": "https://example.com/atlas-market/support"
+    },
+    {
+      "rank": 3,
+      "name": "Vertical analytics pack",
+      "raw_score": 62.6,
+      "adjusted_score": 54.0,
+      "confidence": 0.54,
+      "status": "product hypothesis",
+      "why": "Synthetic demand is strong, but incumbent depth and integration cost are high.",
+      "invalidator": "Buyers prefer existing general analytics after seeing the vertical prototype.",
+      "next_test": "Sell a manual weekly insight pack before building a dashboard.",
+      "source_url": "https://example.com/atlas-market/analytics"
+    },
+    {
+      "rank": 4,
+      "name": "Generic all-in-one dashboard",
+      "raw_score": 50.8,
+      "adjusted_score": 47.4,
+      "confidence": 0.78,
+      "status": "anti-niche",
+      "why": "Crowded positioning, weak differentiation, and a high integration surface reduce entry attractiveness.",
+      "invalidator": "Only a proprietary distribution advantage or exclusive dataset would change the assessment.",
+      "next_test": "Do not build without evidence of that advantage.",
+      "source_url": "https://example.com/atlas-market/analytics"
+    }
+  ],
+  "risks": [
+    {
+      "name": "Segment economics are opaque",
+      "probability": "High",
+      "impact": "Critical",
+      "trigger": "Paid conversion stays below 2% or support cost exceeds gross margin.",
+      "mitigation": "Use paid pilots and cohort contribution margin before scalable acquisition.",
+      "source_url": "https://example.com/atlas-market/results"
+    },
+    {
+      "name": "Incumbent bundling",
+      "probability": "Medium",
+      "impact": "High",
+      "trigger": "A leading suite includes the target workflow at no extra charge.",
+      "mitigation": "Own a deeper vertical job and keep integrations portable."
+    },
+    {
+      "name": "Approval latency",
+      "probability": "Medium",
+      "impact": "Medium",
+      "trigger": "Security review exceeds the 90-day pilot window.",
+      "mitigation": "Start review early and offer a low-permission integration mode.",
+      "source_url": "https://example.com/atlas-market/developer-policy"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Downside",
+      "trigger": "Weekly workflow use below 25% and no paid design partners",
+      "effect": "The wedge is a feature, not a viable product.",
+      "action": "Stop product build and retain only reusable integration components."
+    },
+    {
+      "name": "Base",
+      "trigger": "Three weekly partners, two paid pilots, and support below one hour per account",
+      "effect": "A narrow vertical product is viable for measured expansion.",
+      "action": "Add one adjacent exception workflow and marketplace discovery."
+    },
+    {
+      "name": "Upside",
+      "trigger": "Five paid partners, strong referral demand, and 90-day payback",
+      "effect": "The team has evidence for a broader operations category play.",
+      "action": "Scale partner distribution and add a workflow template library."
+    }
+  ],
+  "unknowns": [
+    {
+      "name": "Segment payer conversion",
+      "why": "Platform receipts do not identify the target segment's willingness to pay.",
+      "validation": "Offer a real paid pilot to five design partners."
+    },
+    {
+      "name": "Ninety-day retention",
+      "why": "Install and transaction signals do not establish durable workflow use.",
+      "validation": "Track weekly completed workflows and retained accounts by cohort."
+    },
+    {
+      "name": "Partner-channel CAC",
+      "why": "The strongest proposed acquisition route has no synthetic cost history.",
+      "validation": "Run two partner campaigns with explicit time and cash attribution."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Atlas Market synthetic audience note",
+      "url": "https://example.com/atlas-market/audience",
+      "tier": "B",
+      "period": "Synthetic Q2 2026",
+      "accessed": "2026-07-18",
+      "claim_type": "synthetic platform claim",
+      "caveat": "Demonstration only; not a real source or market metric."
+    },
+    {
+      "id": "S2",
+      "title": "Atlas Market synthetic operations catalog",
+      "url": "https://example.com/atlas-market/operations",
+      "tier": "B",
+      "period": "Synthetic 2026-07-18 snapshot",
+      "accessed": "2026-07-18",
+      "claim_type": "synthetic catalog observation",
+      "caveat": "Products, ranks, ratings, and activity are fictional."
+    },
+    {
+      "id": "S3",
+      "title": "Atlas Market synthetic support catalog",
+      "url": "https://example.com/atlas-market/support",
+      "tier": "B",
+      "period": "Synthetic 2026-07-18 snapshot",
+      "accessed": "2026-07-18",
+      "claim_type": "synthetic catalog observation",
+      "caveat": "Products, ranks, ratings, and activity are fictional."
+    },
+    {
+      "id": "S4",
+      "title": "Atlas Market synthetic analytics catalog",
+      "url": "https://example.com/atlas-market/analytics",
+      "tier": "B",
+      "period": "Synthetic 2026-07-18 snapshot",
+      "accessed": "2026-07-18",
+      "claim_type": "synthetic catalog observation",
+      "caveat": "Products, ranks, ratings, and activity are fictional."
+    },
+    {
+      "id": "S5",
+      "title": "Atlas Market synthetic fee policy",
+      "url": "https://example.com/atlas-market/fees",
+      "tier": "A",
+      "period": "Synthetic current rule",
+      "accessed": "2026-07-18",
+      "claim_type": "synthetic rule",
+      "caveat": "Illustrative only; no real platform policy is represented."
+    }
+  ],
+  "limitations": [
+    "Every value in this example is synthetic and must not be cited as market evidence.",
+    "Synthetic storefront order is not revenue rank, market share, or user count.",
+    "The example demonstrates the data contract and presentation, not a real research conclusion."
+  ]
+}

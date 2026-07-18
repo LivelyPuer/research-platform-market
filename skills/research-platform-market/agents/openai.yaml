@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Platform Markets"
+  short_description: "Evidence-backed platform market research"
+  default_prompt: "Use $research-platform-market to evaluate a digital platform, map category leaders, rank entry opportunities, and build a sourced HTML dashboard."

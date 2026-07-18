@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "meta": {
+    "platform": "[Platform]",
+    "title": "[Platform] market research",
+    "as_of": "[ISO-8601 timestamp with time zone]",
+    "geography": "[Geography and surfaces]",
+    "decision": "[Decision this report supports]",
+    "locale": "en-US",
+    "ranking_rule": "[Ranking, login, device and filter state]",
+    "methodology": "[Short method and decisive limitation]"
+  },
+  "verdict": {
+    "label": "[Verdict]",
+    "score": 0,
+    "confidence": 0,
+    "summary": "[Evidence-based answer]",
+    "best_move": "[First action]",
+    "main_risk": "[Largest counterargument]",
+    "sensitivity": []
+  },
+  "kpis": [],
+  "viability": [],
+  "demand_mix": [],
+  "categories": [],
+  "economics": [],
+  "opportunities": [],
+  "risks": [],
+  "scenarios": [],
+  "unknowns": [],
+  "sources": [],
+  "limitations": []
+}
